@@ -1,6 +1,8 @@
 # pid-vs-mpc-control
 
-Comparing PID and MPC (model predictive control) for making a car-like robot follow a track. The car uses a kinematic bicycle model, and steering angle, steering rate and acceleration are all limited. It starts 1.5 m off the line.
+Two ways to keep a self-driving car on the road. One just reacts when it drifts off the line. The other looks ahead and starts turning before the corner. I ran both on the same track to see which stays closer to the line.
+
+**Technical side:** Comparing PID and MPC (model predictive control) for making a car-like robot follow a track. The car uses a kinematic bicycle model, and steering angle, steering rate and acceleration are all limited. It starts 1.5 m off the line.
 
 ![PID vs MPC](media/tracking.gif)
 
